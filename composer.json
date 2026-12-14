@@ -19,11 +19,11 @@
         }
     ],
     "require": {
-        "moox/builder": "5.3.0",
-        "moox/core": "5.3.0",
-        "moox/localization": "5.3.0",
-        "moox/media": "5.3.0",
-        "moox/support": "5.3.0"
+        "moox/builder": "5.3.1",
+        "moox/core": "5.3.1",
+        "moox/localization": "5.3.1",
+        "moox/media": "5.3.1",
+        "moox/support": "5.3.1"
     },
     "autoload": {
         "psr-4": {
@@ -70,7 +70,7 @@
     },
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.0"
+        "moox/devtools": "5.3.1"
     },
     "config": {
         "allow-plugins": {
